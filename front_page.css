@@ -1,0 +1,248 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Roboto', sans-serif;
+}
+header {
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    background: rgba(51, 51, 51, 0.8);
+    color: #fff;
+    padding: 15px 0; 
+    transition: background-color 0.3s ease;
+}
+
+header.scrolled {
+    background-color: #333; 
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 30px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+}
+
+nav ul li {
+    margin-right: 0;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 18px;
+    padding: 8px 15px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+nav ul li a:hover {
+    background-color: #fff;
+    color: #333;
+    border-radius: 5px;
+}
+
+.site-title {
+    font-size: 30px;
+    font-weight: bold;
+    color: #fff;
+}
+
+.social-icons {
+    display: flex;
+    gap: 10px;
+}
+
+.social-icons a {
+    color: #7388fc;
+    font-size: 18px;
+    transition: color 0.3s ease;
+}
+
+.social-icons a:hover {
+    color: #ccc;
+}
+
+body {
+    padding-top: 100px;
+}
+
+.hero-image {
+    background-image: url('event.jpg');
+    height: 400px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+    }
+    
+    .hero-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: #fff;
+    }
+    
+    .hero-text h1 {
+    font-size: 60px;
+    margin-bottom: 20px;
+    }
+    
+    .hero-text p {
+    font-size: 25px;
+    }
+    
+    .services {
+        padding: 50px;
+        background-color: #f8f9fa;
+        text-align: center;
+    }
+    
+    .services h2 {
+        font-size: 40px;
+        margin-bottom: 50px;
+        color: #333; 
+    }
+    
+    .service-container {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 30px;
+    }
+    
+    .service-box {
+        background-color: #fff;
+        padding: 30px;
+        border-radius: 10px;
+        box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1); 
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    
+    .service-box:hover {
+        transform: translateY(-10px);
+        box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+    }
+    
+    .service-icon {
+        background-color: #333;
+        color: #fff;
+        font-size: 40px;
+        border-radius: 50%;
+        height: 80px;
+        width: 80px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-bottom: 20px;
+    }
+    
+    .services h3 {
+        font-size: 24px;
+        margin-bottom: 15px;
+        color: #333;
+    }
+    
+    .services p {
+        font-size: 16px;
+        line-height: 1.6;
+        color: #666;
+    }
+    
+    
+    .events {
+    background-color: #f4f4f4;
+    padding: 50px;
+    text-align: center;
+    }
+    
+    .events h2 {
+    font-size: 40px;
+    margin-bottom: 50px;
+    }
+    
+    .event-box {
+    background-color: #fff;
+    padding: 30px;
+    box-shadow: 0px 0px 20px rgba(0,0,0,0.1);
+    margin-bottom: 50px;
+    }
+    
+    .event-box img {
+    width: 100%;
+    margin-bottom: 20px;
+    }
+    
+    .event-box h3 {
+    font-size: 30px;
+    margin-bottom: 20px;
+    }
+    
+    .event-box p {
+    font-size: 18px;
+    line-height: 1.5;
+    margin-bottom: 30px;
+    }
+    
+    .btn {
+    background-color: #333;
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 18px;
+    transition: background-color 0.3s ease;
+    }
+    
+    .btn:hover {
+    background-color: #555;
+    }
+    
+    .about {
+    background-color: #fff;
+    padding: 50px;
+    text-align: center;
+    }
+    
+    .about h2 {
+    font-size: 40px;
+    margin-bottom: 50px;
+    }
+    
+    .about p {
+    font-size: 18px;
+    line-height: 1.5;
+    margin-bottom: 30px;
+    }
+    
+    footer {
+    background-color: #333;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+    margin-top: 50px;
+    }
+    
+    footer p {
+    font-size: 16px;
+    }
+    
+    footer a {
+    color: #fff;
+    text-decoration: none;
+    }
+    
+    
+    
+    
+    
